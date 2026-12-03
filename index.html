@@ -6,6 +6,14 @@
 <title>2026 Teto and Pilar Guillermo Clan Family Reunion</title>
 <meta name="description" content="You are warmly invited to the 2026 Teto and Pilar Guillermo Clan Family Reunion · December 23, 2026 · Firstgate, Alibagu, City of Ilagan, Isabela">
 <meta name="theme-color" content="#1c0409">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://magxsolutions2026-cloud.github.io/invitation/">
+<meta property="og:title" content="You're invited · 2026 Teto and Pilar Guillermo Clan Family Reunion">
+<meta property="og:description" content="December 23, 2026 · Firstgate, Alibagu, City of Ilagan, Isabela. Tap to open your invitation.">
+<meta property="og:image" content="https://magxsolutions2026-cloud.github.io/invitation/assets/og-card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teto and Pilar Guillermo in a gold medallion beside the reunion date">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -141,7 +149,7 @@ nav.top .fs{color:var(--gold-300);opacity:.85;padding:6px;display:grid;place-ite
 .z1{transform:translateZ(26px)}.z2{transform:translateZ(46px)}
 .medal-wrap{transform:translateZ(70px)}
 .medal{width:62%;margin:0 auto 8px;filter:drop-shadow(0 14px 14px rgba(60,20,10,.35))}
-.card-kicker{font-family:Cinzel,serif;font-size:9.5px;letter-spacing:.32em;color:var(--gold-700);line-height:1.9}
+.card-kicker{font-family:Cinzel,serif;font-size:10.5px;letter-spacing:.32em;color:var(--gold-700);line-height:1.9}
 .card-title{font-family:Cinzel,serif;font-weight:600;font-size:clamp(12.5px,3.6vw,16px);letter-spacing:.17em;color:var(--wine-500);margin-top:12px;line-height:1.7}
 .card-script{font-size:clamp(42px,12vw,68px);line-height:1.2;margin:4px 0 0}
 .card-year{font-family:Cinzel,serif;font-size:clamp(24px,7vw,34px);letter-spacing:.42em;padding-left:.42em;line-height:1.3}
@@ -155,7 +163,7 @@ nav.top .fs{color:var(--gold-300);opacity:.85;padding:6px;display:grid;place-ite
 .host{font-size:clamp(15.5px,4.2vw,17px);color:#5d4330;margin-top:14px;line-height:1.45}
 .host b{font-weight:600;color:var(--wine-500)}
 .for-row{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:0}
-.for-row .lbl{font-family:Jost,sans-serif;font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:#8a7055}
+.for-row .lbl{font-family:Jost,sans-serif;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:#8a7055}
 .for-row .n{font-size:clamp(28px,8vw,36px);line-height:1.25}
 .sprig{position:absolute;pointer-events:none;will-change:transform}
 .sprig canvas{width:100%;height:100%}
@@ -201,11 +209,18 @@ nav.top .fs{color:var(--gold-300);opacity:.85;padding:6px;display:grid;place-ite
 .tile .box{position:relative;aspect-ratio:.86;border-radius:12px;background:linear-gradient(160deg,#7a2131,#4a0f1a 55%,#300810);
   box-shadow:inset 0 1px 0 rgba(255,220,200,.25),inset 0 -2px 0 rgba(0,0,0,.4),0 0 0 1px rgba(201,162,74,.5),0 0 0 4px rgba(42,7,13,.9),0 0 0 5px rgba(201,162,74,.3),0 18px 24px -10px rgba(0,0,0,.7);
   display:grid;place-items:center;overflow:hidden}
-.tile .box::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.45)}
+.tile .box{perspective:420px}
+.tile .box::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55);z-index:5}
+.tile .h{position:absolute;inset:0;display:grid;place-items:center;border-radius:inherit;background:inherit;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.tile .h.top,.tile .h.ft{clip-path:inset(0 0 50% 0)}
+.tile .h.bot,.tile .h.fb{clip-path:inset(50% 0 0 0)}
+.tile .h.ft{z-index:3}.tile .h.fb{z-index:4;transform:rotateX(90deg)}
+.tile .box.go .ft{animation:flipT .3s ease-in both}
+.tile .box.go .fb{animation:flipB .3s ease-out .3s both}
+@keyframes flipT{from{transform:rotateX(0);filter:brightness(1)}to{transform:rotateX(-90deg);filter:brightness(.55)}}
+@keyframes flipB{from{transform:rotateX(90deg);filter:brightness(1.5)}to{transform:rotateX(0);filter:brightness(1)}}
 .tile .num{font-family:Cinzel,serif;font-weight:500;font-size:clamp(30px,9vw,56px);line-height:1}
-.tile .num.tick{animation:tick .5s var(--ease)}
-@keyframes tick{0%{transform:translateY(-35%);opacity:0}100%{transform:none;opacity:1}}
-.tile .lab{font-family:Jost,sans-serif;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-300);margin-top:12px}
+.tile .lab{font-family:Jost,sans-serif;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-300);margin-top:12px}
 .count-note{text-align:center;margin-top:22px;font-style:italic;color:#d8c3a5;font-size:17px}
 
 /* ---- details ---- */
@@ -249,6 +264,59 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1s var(--ease)}
 .rv.in{opacity:1;transform:none}
 
+/* ---- nav progress + active ---- */
+nav.top a{position:relative}
+nav.top a::after{content:"";position:absolute;left:0;right:.18em;bottom:3px;height:1px;background:var(--gold-300);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+nav.top a.on{opacity:1;color:var(--gold-100)}
+nav.top a.on::after{transform:scaleX(1)}
+nav.top .prog{position:absolute;left:0;right:0;bottom:0;height:1px;transform-origin:left;transform:scaleX(var(--p,0));background:linear-gradient(90deg,rgba(233,207,134,0),var(--gold-300) 70%,var(--gold-100));opacity:.8}
+
+/* ---- section title write-in + flourish draw ---- */
+/* clip only once revealed: a fully clipped element never counts as "in view" */
+.h2.rv.in{animation:titleIn 1.7s cubic-bezier(.5,.1,.4,1) both}
+@keyframes titleIn{from{clip-path:inset(-30% 100% -30% -10%)}to{clip-path:inset(-30% -10% -30% -10%)}}
+.orn.sweep{margin:2px auto 10px;opacity:0}
+.orn.sweep.in{opacity:1;animation:ornIn 1.4s var(--ease) .5s both}
+@keyframes ornIn{from{clip-path:inset(0 50% 0 50%)}to{clip-path:inset(0 0 0 0)}}
+
+/* ---- developing photo ---- */
+.print{translate:0 var(--py,0px)}
+.print-stage .print img{filter:sepia(1) brightness(1.3) contrast(.75) blur(3px);transition:filter 2.8s ease .5s}
+.print-stage.in .print img{filter:sepia(.15) contrast(1.04)}
+
+/* ---- panels tilt ---- */
+.panel{transition:opacity 1s ease,transform .5s var(--ease)}
+.panel.tilting{transition:transform .12s linear}
+
+/* ---- faq ---- */
+.faq .a{overflow:hidden}
+.faq details.closing summary::after{transform:rotate(45deg) translateY(-3px)}
+
+/* ---- day-of ---- */
+.count.done .num{font-size:clamp(26px,7vw,44px)}
+
+/* ---- quick-action bar + toast ---- */
+.actbar{position:fixed;left:50%;bottom:calc(14px + var(--sb));z-index:25;display:flex;gap:4px;padding:5px;border-radius:999px;
+  background:rgba(28,4,9,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  box-shadow:0 0 0 1px rgba(233,207,134,.45),0 0 0 4px rgba(28,4,9,.6),0 16px 34px -8px rgba(0,0,0,.85);
+  transform:translate(-50%,160%);opacity:0;transition:transform .6s var(--ease),opacity .45s;pointer-events:none}
+.actbar.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.actbar>*{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;font-family:Cinzel,serif;font-size:10.5px;font-weight:600;letter-spacing:.08em;color:var(--gold-100);text-decoration:none;white-space:nowrap;transition:background .25s,transform .2s}
+.actbar>*:active{transform:scale(.95)}
+.actbar>.pri{background:linear-gradient(180deg,#fbe9b4,#d6b061 50%,#b38837);color:var(--wine-800);box-shadow:inset 0 1px 0 #fff6d8}
+@media (hover:hover){.actbar>*:not(.pri):hover{background:rgba(233,207,134,.12)}}
+@media (max-width:419px){.actbar svg{display:none}.actbar>*{padding:0 15px}}
+.toast{position:fixed;left:50%;bottom:calc(82px + var(--sb));z-index:30;transform:translate(-50%,10px);opacity:0;pointer-events:none;transition:opacity .35s,transform .35s var(--ease);
+  padding:11px 18px;border-radius:999px;background:var(--ivory);color:var(--wine-800);font-family:Jost,sans-serif;font-size:13px;letter-spacing:.04em;box-shadow:0 12px 28px -8px rgba(0,0,0,.7)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.skip{margin-top:18px;font-family:Jost,sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-300);opacity:0;padding:10px 14px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:rgba(233,207,134,.4);transition:opacity .6s}
+.skip.show{opacity:.75}
+
+/* ---- focus ---- */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold-300);outline-offset:4px;border-radius:6px}
+
+@media (max-width:759px){#details{padding-top:36px}}
+
 /* ---- larger screens ---- */
 @media (min-width:760px){
   section{padding:130px 0}
@@ -262,7 +330,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
   .panel{padding:42px 34px}
   .hostcard{padding:50px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.card3d .w,.card3d .medal,.mono .tp,.wl-clan,.wl-title{opacity:1!important;transform:none!important}.card3d .ink{clip-path:none!important}.mono .ring{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.card3d .w,.card3d .medal,.mono .tp,.wl-clan,.wl-title{opacity:1!important;transform:none!important}.card3d .ink,.h2.rv,.orn.sweep{clip-path:none!important}.orn.sweep{opacity:1!important}.print-stage .print img{filter:sepia(.15) contrast(1.04)!important}.mono .ring{stroke-dashoffset:0}}
 </style>
 </head>
 <body class="locked">
@@ -306,6 +374,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
       <button class="continue" id="continueBtn" type="button" hidden>CONTINUE</button>
     </div>
     <div class="wl-note" id="wlNote">Preparing your invitation</div>
+    <button class="skip" id="skipBtn" type="button" hidden>Skip intro</button>
   </div>
 </section>
 
@@ -335,7 +404,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
 
 <!-- ============ SITE ============ -->
 <div id="site">
-  <nav class="top" id="nav">
+  <nav class="top" id="nav"><span class="prog" id="prog" aria-hidden="true"></span>
     <a href="#invitation">INVITE</a><a href="#celebration">DATE</a><a href="#details">DETAILS</a>
     <button id="fsBtn" class="fs" aria-label="Toggle full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </nav>
@@ -392,11 +461,11 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
       <div class="eyebrow rv">Save the date</div>
       <h2 class="h2 script foil rv">The Celebration</h2>
       <p class="lede rv">A gathering of generations to honor the love of Teto and Pilar Guillermo and the family they began.</p>
-      <div class="count rv" aria-live="polite">
-        <div class="tile"><div class="box"><span class="num foil" id="cd-d">00</span></div><div class="lab">Days</div></div>
-        <div class="tile"><div class="box"><span class="num foil" id="cd-h">00</span></div><div class="lab">Hours</div></div>
-        <div class="tile"><div class="box"><span class="num foil" id="cd-m">00</span></div><div class="lab">Mins</div></div>
-        <div class="tile"><div class="box"><span class="num foil" id="cd-s">00</span></div><div class="lab">Secs</div></div>
+      <div class="count rv" id="count" role="timer" aria-label="Countdown to December 23, 2026">
+        <div class="tile" aria-hidden="true"><div class="box" id="cd-d"><div class="h top"><span class="num foil">00</span></div><div class="h bot" aria-hidden="true"><span class="num foil">00</span></div><div class="h ft" aria-hidden="true"><span class="num foil">00</span></div><div class="h fb" aria-hidden="true"><span class="num foil">00</span></div></div><div class="lab">Days</div></div>
+        <div class="tile" aria-hidden="true"><div class="box" id="cd-h"><div class="h top"><span class="num foil">00</span></div><div class="h bot" aria-hidden="true"><span class="num foil">00</span></div><div class="h ft" aria-hidden="true"><span class="num foil">00</span></div><div class="h fb" aria-hidden="true"><span class="num foil">00</span></div></div><div class="lab">Hours</div></div>
+        <div class="tile" aria-hidden="true"><div class="box" id="cd-m"><div class="h top"><span class="num foil">00</span></div><div class="h bot" aria-hidden="true"><span class="num foil">00</span></div><div class="h ft" aria-hidden="true"><span class="num foil">00</span></div><div class="h fb" aria-hidden="true"><span class="num foil">00</span></div></div><div class="lab">Mins</div></div>
+        <div class="tile" aria-hidden="true"><div class="box" id="cd-s"><div class="h top"><span class="num foil">00</span></div><div class="h bot" aria-hidden="true"><span class="num foil">00</span></div><div class="h ft" aria-hidden="true"><span class="num foil">00</span></div><div class="h fb" aria-hidden="true"><span class="num foil">00</span></div></div><div class="lab">Secs</div></div>
       </div>
       <p class="count-note" id="cd-note">Counting every moment until we gather again</p>
     </div>
@@ -421,7 +490,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
           <div class="big foil">Firstgate, Alibagu</div>
           <div class="mid">CITY OF ILAGAN, ISABELA</div>
           <p>Philippines · A place woven into the story of our clan.</p>
-          <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Firstgate%2C+Alibagu%2C+City+of+Ilagan%2C+Isabela%2C+Philippines">GET DIRECTIONS →</a></div>
+          <div class="btns"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Firstgate%2C+Alibagu%2C+City+of+Ilagan%2C+Isabela%2C+Philippines">GET DIRECTIONS →</a><button class="btn ghost" id="copyAddr" type="button">COPY ADDRESS</button></div>
         </div>
       </div>
       <div class="hostcard on-paper rv">
@@ -435,6 +504,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
         <h2 class="h2 script foil rv">FAQ</h2>
         <div class="faq rv">
           <details open><summary>What time should we arrive?</summary><div class="a">The exact time will be announced soon. We’ll let everyone know once it’s final.</div></details>
+          <details><summary>Is there a dress code?</summary><div class="a">To be announced. We’ll share it with the family soon.</div></details>
           <details><summary>Is parking available?</summary><div class="a">Yes, ample parking is available at Firstgate, Alibagu.</div></details>
           <details><summary>Who can I contact with questions?</summary><div class="a">Contact Adrian Guillermo at <a href="tel:+639550970063">0955 097 0063</a>.</div></details>
         </div>
@@ -448,6 +518,13 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
     <div class="foot-small rv">THE GUILLERMO CLAN<br>HONORING OUR ROOTS AND LEGACY<br>HOSTED BY THE EDWIN AND LINA GUILLERMO FAMILY<br>DECEMBER 23, 2026 · ISABELA, PHILIPPINES</div>
   </footer>
 </div>
+
+<div class="actbar" id="actbar" role="toolbar" aria-label="Quick actions">
+  <button class="pri" id="abCal" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>SAVE DATE</button>
+  <a id="abMap" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Firstgate%2C+Alibagu%2C+City+of+Ilagan%2C+Isabela%2C+Philippines"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>DIRECTIONS</a>
+  <button id="abShare" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>SHARE</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (()=>{
@@ -581,6 +658,12 @@ const isFull=()=>!!(document.fullscreenElement||document.webkitFullscreenElement
 function goFull(){if(!fsOK||isFull())return Promise.resolve();try{const p=(root.requestFullscreen||root.webkitRequestFullscreen).call(root,{navigationUI:'hide'});return Promise.resolve(p).catch(()=>{})}catch(e){return Promise.resolve()}}
 const fsBtn=$('#fsBtn');if(!fsOK)fsBtn.remove();else fsBtn.addEventListener('click',()=>{if(isFull()){try{(document.exitFullscreen||document.webkitExitFullscreen).call(document)}catch(e){}}else goFull()});
 
+/* ---------- returning guests can skip the intro ---------- */
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const skipBtn=$('#skipBtn');
+if(store.get('gcr-opened')){skipBtn.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>skipBtn.classList.add('show')))}
+skipBtn.addEventListener('click',()=>{opened=true;reveal()});
+
 /* ---------- welcome -> continue ---------- */
 const welcome=$('#welcome'),cont=$('#continueBtn'),intro=$('#intro'),env=$('#env'),site=$('#site');
 let ready=buildEnvelope().then(async()=>{
@@ -647,7 +730,8 @@ seal.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDe
 $('#stage').addEventListener('click',e=>{if(!e.target.closest('#seal'))openEnvelope()});
 
 function reveal(){
-  welcome.classList.add('gone');
+  if(reveal.done)return;reveal.done=true;store.set('gcr-opened','1');
+  welcome.classList.add('gone');setTimeout(()=>welcome.remove(),1000);
   intro.classList.add('gone');document.body.classList.remove('locked');site.classList.add('on');
   scrollTo(0,0);
   setTimeout(()=>{envOn=false;intro.remove()},1100); // free the envelope canvases
@@ -729,11 +813,25 @@ addEventListener('scroll',()=>{if(navTick)return;navTick=true;requestAnimationFr
 if(canHover){const pr=$('#print');pr.addEventListener('pointermove',e=>{const r=pr.getBoundingClientRect();pr.style.transform=`rotate(-3.5deg) rotateY(${(((e.clientX-r.left)/r.width-.5)*14).toFixed(1)}deg) rotateX(${((.5-(e.clientY-r.top)/r.height)*12).toFixed(1)}deg)`});pr.addEventListener('pointerleave',()=>pr.style.transform='')}
 
 /* ---------- countdown ---------- */
-const target=new Date('2026-12-23T00:00:00+08:00').getTime(),cd={d:$('#cd-d'),h:$('#cd-h'),m:$('#cd-m'),s:$('#cd-s')},prev={},pad=n=>String(n).padStart(2,'0');
+const target=new Date('2026-12-23T00:00:00+08:00').getTime(),cd={d:$('#cd-d'),h:$('#cd-h'),m:$('#cd-m'),s:$('#cd-s')},setH=(b,c,t)=>b.querySelector('.'+c+' .num').textContent=t,prev={},pad=n=>String(n).padStart(2,'0');
 function tick(){const diff=Math.max(0,target-Date.now()),v={d:Math.floor(diff/864e5),h:Math.floor(diff/36e5)%24,m:Math.floor(diff/6e4)%60,s:Math.floor(diff/1e3)%60};
-  for(const k in v){const t=pad(v[k]);if(prev[k]!==t){cd[k].textContent=t;if(prev[k]!==undefined){cd[k].classList.remove('tick');void cd[k].offsetWidth;cd[k].classList.add('tick')}prev[k]=t}}
-  if(!diff)$('#cd-note').textContent='The celebration has begun — welcome home'}
-tick();setInterval(tick,1000);
+  for(const k in v){const t=pad(v[k]),o=prev[k],b=cd[k];if(o===t)continue;prev[k]=t;
+    if(o===undefined||reduce||document.hidden){for(const c of['top','bot','ft','fb'])setH(b,c,t);continue}
+    setH(b,'top',t);setH(b,'bot',o);setH(b,'ft',o);setH(b,'fb',t);b.classList.remove('go');void b.offsetWidth;b.classList.add('go')}
+  const lbl=diff?`${v.d} days, ${v.h} hours and ${v.m} minutes until the reunion`:'The reunion has begun';
+  if(countEl.getAttribute('aria-label')!==lbl)countEl.setAttribute('aria-label',lbl);
+  if(!diff&&!dayOf)celebrate()}
+let dayOf=false;
+function celebrate(){
+  dayOf=true;countEl.classList.add('done');clearInterval(tickT);
+  $('#cd-note').textContent='The celebration has begun — welcome home';
+  ['WELCOME','HOME','DEAR','FAMILY'].forEach((w,i)=>{const b=Object.values(cd)[i];b.parentNode.querySelector('.lab').textContent=w;
+    setTimeout(()=>{setH(b,'bot',b.querySelector('.top .num').textContent);setH(b,'ft',b.querySelector('.top .num').textContent);setH(b,'top','✦');setH(b,'fb','✦');
+      if(reduce){setH(b,'bot','✦');setH(b,'ft','✦')}else{b.classList.remove('go');void b.offsetWidth;b.classList.add('go')}},reduce?0:i*180)});
+  const go=()=>setTimeout(()=>burst(),reduce?0:700);
+  if(countEl.classList.contains('in'))go();else{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();go()}},{threshold:.4});o.observe(countEl)}
+}
+const countEl=$('#count');let tickT;tick();if(!dayOf)tickT=setInterval(tick,1000);
 
 /* ---------- calendar ---------- */
 const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Guillermo Clan//Family Reunion 2026//EN','BEGIN:VEVENT','UID:guillermo-clan-reunion-2026@family','DTSTAMP:20260101T000000Z','DTSTART;VALUE=DATE:20261223','DTEND;VALUE=DATE:20261224','SUMMARY:2026 Teto and Pilar Guillermo Clan Family Reunion','LOCATION:Firstgate\\, Alibagu\\, City of Ilagan\\, Isabela\\, Philippines','DESCRIPTION:Honoring our roots and legacy. Warmly hosted by the Edwin and Lina Guillermo Family.','END:VEVENT','END:VCALENDAR'].join('\r\n');
@@ -741,17 +839,68 @@ const gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+e
 $('#gcal').href=gcal;
 $('#addCal').addEventListener('click',()=>{try{const u=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download='guillermo-clan-reunion-2026.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}catch(e){location.href=gcal}});
 
+/* ---------- toast, copy, share ---------- */
+const toastEl=$('#toast');
+function toast(msg){toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>toastEl.classList.remove('show'),2400)}
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+}
+const ADDR='Firstgate, Alibagu, City of Ilagan, Isabela, Philippines';
+$('#copyAddr').addEventListener('click',async()=>toast(await copyText(ADDR)?'Address copied':ADDR));
+const shareURL=/^https?:/.test(location.protocol)?location.origin+location.pathname:'https://magxsolutions2026-cloud.github.io/invitation/';
+$('#abShare').addEventListener('click',async()=>{
+  const data={title:'2026 Teto and Pilar Guillermo Clan Family Reunion',text:'You are warmly invited to the 2026 Teto and Pilar Guillermo Clan Family Reunion · December 23, 2026 · Firstgate, Alibagu, City of Ilagan, Isabela',url:shareURL};
+  if(navigator.share){try{await navigator.share(data);return}catch(e){if(e&&e.name==='AbortError')return}}
+  toast(await copyText(shareURL)?'Invitation link copied — paste it in the family chat':shareURL);
+});
+$('#abCal').addEventListener('click',()=>$('#addCal').click());
+
+/* ---------- scroll-driven: nav progress, active link, photo parallax, action bar ---------- */
+const prog=$('#prog'),actbar=$('#actbar'),printEl=$('#print'),printStage=printEl.closest('.print-stage');
+let footVis=false,scTick=false;
+new IntersectionObserver(es=>{footVis=es[0].isIntersecting;onScroll()},{rootMargin:'0px 0px -12% 0px'}).observe($('footer'));
+function onScroll(){if(scTick)return;scTick=true;requestAnimationFrame(()=>{scTick=false;
+  const y=scrollY,max=Math.max(1,document.documentElement.scrollHeight-innerHeight);
+  prog.style.setProperty('--p',(y/max).toFixed(4));
+  actbar.classList.toggle('show',y>innerHeight*.75&&!footVis);
+  if(!reduce){const r=printStage.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)printEl.style.setProperty('--py',((r.top+r.height/2-innerHeight/2)*-.07).toFixed(1)+'px')}
+})}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+const navLinks=[...document.querySelectorAll('nav.top a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+['invitation','memory','celebration','details'].forEach(id=>spy.observe(document.getElementById(id)));
+
+/* ---------- section titles: flourish draws in under each heading ---------- */
+document.querySelectorAll('.h2.rv').forEach(h=>{const o=document.createElement('div');o.className='orn sweep';o.setAttribute('aria-hidden','true');h.after(o);io.observe(o)});
+
+/* ---------- detail panels tilt toward the cursor ---------- */
+if(canHover&&!reduce)document.querySelectorAll('.panel').forEach(pn=>{
+  pn.addEventListener('pointermove',e=>{const r=pn.getBoundingClientRect();pn.classList.add('tilting');
+    pn.style.transform=`perspective(900px) rotateX(${((.5-(e.clientY-r.top)/r.height)*7).toFixed(2)}deg) rotateY(${(((e.clientX-r.left)/r.width-.5)*9).toFixed(2)}deg) translateZ(6px)`});
+  pn.addEventListener('pointerleave',()=>{pn.classList.remove('tilting');pn.style.transform=''})});
+
+/* ---------- FAQ: smooth open/close ---------- */
+document.querySelectorAll('.faq details').forEach(d=>{const sm=d.querySelector('summary'),a=d.querySelector('.a');
+  sm.addEventListener('click',e=>{if(reduce)return;e.preventDefault();if(d.dataset.busy)return;d.dataset.busy='1';
+    if(d.open){d.classList.add('closing');a.animate([{height:a.offsetHeight+'px',opacity:1},{height:'0px',paddingBottom:'0px',opacity:0}],{duration:320,easing:'cubic-bezier(.4,0,.2,1)'}).finished.then(()=>{d.open=false;d.classList.remove('closing');delete d.dataset.busy})}
+    else{d.open=true;const h=a.offsetHeight;a.animate([{height:'0px',paddingBottom:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'}).finished.then(()=>delete d.dataset.busy)}})});
+
 /* ---------- gold dust (one pre-drawn sprite, light on phones) ---------- */
 const cv=$('#dust'),cx2=cv.getContext('2d'),spr=document.createElement('canvas');spr.width=spr.height=32;
 {const g=spr.getContext('2d'),rg=g.createRadialGradient(16,16,0,16,16,16);rg.addColorStop(0,'rgba(255,240,190,1)');rg.addColorStop(.35,'rgba(255,225,150,.5)');rg.addColorStop(1,'rgba(255,220,140,0)');g.fillStyle=rg;g.fillRect(0,0,32,32)}
 let P=[],dd=Math.min(1.5,window.devicePixelRatio||1);
 function sizeDust(){cv.width=innerWidth*dd;cv.height=innerHeight*dd;const n=lowPower?22:46;P=Array.from({length:n},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:(Math.random()*4+3)*dd,v:(Math.random()*.22+.06)*dd,a:Math.random()*6.28,b:Math.random()<.15}))}
 sizeDust();addEventListener('resize',sizeDust);
+let C=[];
+function burst(){const r=countEl.getBoundingClientRect(),ox=(r.left+r.width/2)*dd,oy=(r.top+r.height/2)*dd,n=lowPower?70:140;
+  for(let i=0;i<n;i++){const a=Math.random()*6.28,v=(Math.random()*7+3)*dd;C.push({x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v-5*dd,r:(Math.random()*4+2.5)*dd,l:1,d:Math.random()*.008+.006})}}
 let lastD=0;
 (function dust(now){
   requestAnimationFrame(dust);
   if(reduce||document.hidden||now-lastD<(lowPower?32:16))return;lastD=now;
   cx2.clearRect(0,0,cv.width,cv.height);
+  if(C.length){for(const c of C){c.vy+=.16*dd;c.vx*=.985;c.vy*=.985;c.x+=c.vx;c.y+=c.vy;c.l-=c.d;cx2.globalAlpha=Math.max(0,c.l);cx2.drawImage(spr,c.x-c.r*2,c.y-c.r*2,c.r*4,c.r*4)}C=C.filter(c=>c.l>0&&c.y<cv.height+40)}
   for(const p of P){p.y-=p.v;p.a+=.012;p.x+=Math.sin(p.a)*.25*dd;if(p.y<-20){p.y=cv.height+20;p.x=Math.random()*cv.width}
     const s=p.b?p.r*3:p.r;cx2.globalAlpha=(p.b?.25:.8)*(.45+.55*Math.sin(p.a*2.3));cx2.drawImage(spr,p.x-s,p.y-s,s*2,s*2)}
 })(0);
