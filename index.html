@@ -208,20 +208,6 @@ nav.top .fs{color:var(--gold-300);opacity:.85;padding:6px;display:grid;place-ite
 .tile .lab{font-family:Jost,sans-serif;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-300);margin-top:12px}
 .count-note{text-align:center;margin-top:22px;font-style:italic;color:#d8c3a5;font-size:17px}
 
-/* ---- program ---- */
-.timeline{position:relative;margin:40px auto 0;max-width:880px}
-.timeline::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:2px;background:linear-gradient(transparent,var(--gold-500) 4%,var(--gold-500) 96%,transparent);opacity:.6}
-.ev{position:relative;padding:0 0 22px 38px;perspective:900px}
-.ev .node{position:absolute;left:3px;top:22px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff5cf,#d4ad5a 45%,#7d5a22);box-shadow:0 0 0 4px var(--wine-800),0 0 0 5px rgba(201,162,74,.6)}
-.cardlet{position:relative;padding:18px 20px;border-radius:10px;background-color:#f3e9d4;color:var(--ink);
-  background-image:linear-gradient(160deg,rgba(255,255,255,.45),transparent),var(--paper);
-  box-shadow:0 1px 0 #fff inset,0 3px 0 #cdb784,0 20px 30px -16px rgba(0,0,0,.7);transform-origin:left center;
-  opacity:0;transform:rotateY(-20deg) translateY(26px);transition:transform .9s var(--ease),opacity .9s}
-.ev.in .cardlet{opacity:1;transform:none}
-.cardlet .time{font-family:Cinzel,serif;font-size:10.5px;letter-spacing:.2em;color:var(--gold-700)}
-.cardlet h3{font-family:Cinzel,serif;font-weight:600;font-size:15.5px;letter-spacing:.05em;color:var(--wine-500);margin:6px 0 6px;line-height:1.45}
-.cardlet ul{list-style:none;font-size:16.5px;line-height:1.5;color:#55402f}
-
 /* ---- details ---- */
 .duo{display:grid;gap:18px;margin-top:40px}
 .panel{position:relative;padding:32px 22px;border-radius:14px;text-align:center;background:linear-gradient(160deg,#6e1b28,#3f0c16);
@@ -274,14 +260,6 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
   .pill-row{justify-content:flex-start}
   .duo{grid-template-columns:1fr 1fr;gap:28px}
   .panel{padding:42px 34px}
-  .timeline::before{left:50%;transform:translateX(-50%)}
-  .ev{width:50%;padding:0 42px 30px}
-  .ev:nth-child(odd){text-align:right}
-  .ev:nth-child(even){margin-left:50%}
-  .ev .node{left:auto;right:-9px}
-  .ev:nth-child(even) .node{left:-9px;right:auto}
-  .ev:nth-child(odd) .cardlet{transform-origin:right center;transform:rotateY(20deg) translateY(26px)}
-  .ev.in:nth-child(odd) .cardlet{transform:none}
   .hostcard{padding:50px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.card3d .w,.card3d .medal,.mono .tp,.wl-clan,.wl-title{opacity:1!important;transform:none!important}.card3d .ink{clip-path:none!important}.mono .ring{stroke-dashoffset:0}}
@@ -358,7 +336,7 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
 <!-- ============ SITE ============ -->
 <div id="site">
   <nav class="top" id="nav">
-    <a href="#invitation">INVITE</a><a href="#celebration">DATE</a><a href="#program">PROGRAM</a><a href="#details">DETAILS</a>
+    <a href="#invitation">INVITE</a><a href="#celebration">DATE</a><a href="#details">DETAILS</a>
     <button id="fsBtn" class="fs" aria-label="Toggle full screen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
   </nav>
 
@@ -421,14 +399,6 @@ footer{padding:90px 0 calc(56px + var(--sb));text-align:center}
         <div class="tile"><div class="box"><span class="num foil" id="cd-s">00</span></div><div class="lab">Secs</div></div>
       </div>
       <p class="count-note" id="cd-note">Counting every moment until we gather again</p>
-    </div>
-  </section>
-
-  <section id="program">
-    <div class="wrap">
-      <div class="eyebrow rv">Together from morning to evening</div>
-      <h2 class="h2 script foil rv">The Day’s Program</h2>
-      <div class="timeline" id="timeline"></div>
     </div>
   </section>
 
@@ -752,24 +722,9 @@ function loopCard(now){
   requestAnimationFrame(loopCard);
 }
 
-/* ---------- program ---------- */
-const program=[
- ['7:00 AM – 7:30 AM','Arrival & Gathering',['Guests arrive, get settled in, and find their seats.','Light morning coffee and drinks available.']],
- ['7:30 AM – 8:00 AM','Opening Prayer & Welcome Remarks',['Ecumenical opening prayer.','Welcome addresses from family elders and the host committee.']],
- ['8:00 AM – 9:30 AM','Icebreakers & Family Roll Call',['Branch Roll Call: cheering and introduction per family branch.','Quick icebreaker games, name games, and family trivia.']],
- ['9:30 AM – 11:30 AM','Morning Family Games & Activities',['Fun, inclusive activities for children, adults, and seniors.','Enjoy games and group activities together as a family.']],
- ['11:30 AM – 12:00 PM','Family Photo Session',['Grand family portrait with all attendees.','Generational photos: Seniors, Adults, Youth, and Kids.','Individual family branch photos.']],
- ['12:00 PM – 1:30 PM','Buffet Lunch & Open Mic',['Full buffet lunch serving.','Open stage for casual toasts, greetings, and sharing nostalgic memories.']],
- ['1:30 PM – 2:30 PM','Rest, Siesta & Free Time',['Free time for senior rest, kid free-play, and casual social catch-ups.','Vintage photo gallery display area open.']],
- ['2:30 PM onwards','Afternoon Family Activities',['Enjoy a variety of activities and entertainment for all ages.','Relax, participate, and spend time together as a family.']],
- ['4:30 PM – 4:45 PM','Passing of the Host Ceremony',['Symbolic handoff of the reunion torch/banner to the next host branch.','Acceptance remarks and teaser from the upcoming host family.']],
- ['4:45 PM – 5:00 PM','Closing Prayer & Farewell',['Final blessing and closing prayer.','Distribution of family souvenirs and tokens.','Photo wrap-up, and safe travels home.']]];
-const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-$('#timeline').innerHTML=program.map(([t,h,l])=>`<div class="ev"><span class="node"></span><div class="cardlet"><div class="time">${esc(t)}</div><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('');
-
 /* ---------- reveal on scroll, nav ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.rv,.ev').forEach(el=>io.observe(el));
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 let lastY=0,navTick=false;
 addEventListener('scroll',()=>{if(navTick)return;navTick=true;requestAnimationFrame(()=>{const y=scrollY;$('#nav').classList.toggle('hide',y>lastY+4&&y>160);if(y<lastY-4)$('#nav').classList.remove('hide');lastY=y;navTick=false})},{passive:true});
 if(canHover){const pr=$('#print');pr.addEventListener('pointermove',e=>{const r=pr.getBoundingClientRect();pr.style.transform=`rotate(-3.5deg) rotateY(${(((e.clientX-r.left)/r.width-.5)*14).toFixed(1)}deg) rotateX(${((.5-(e.clientY-r.top)/r.height)*12).toFixed(1)}deg)`});pr.addEventListener('pointerleave',()=>pr.style.transform='')}
